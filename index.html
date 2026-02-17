@@ -13,16 +13,21 @@
 
     <main>
         <section id="input-section">
-            <h3>Yhdistä adjektiivi eläimeen</h3>
+            <h3 class="muted">Yhdistä adjektiivi eläimeen</h3>
             <form id="adjective-form">
               <input type="text" id="adjektiivi" placeholder="Anna adjektiivi">
               <button id="search-btn">Etsi</button>
             </form>
-            <p id="input-clarification"></p>
+            <p id="input-clarification" class="muted"></p>
         </section>
+        
         <section id="results-section" class="hidden">
           <p id="result-label">Tänään olet:</p>
           <h2 id="answer"></h2>
+          <div class="button-group">
+            <button id="copy-all">Kopioi kaikki</button>
+            <button id="copy-animal">Kopioi eläin</button>
+          </div>
         </section>
     </main>
 

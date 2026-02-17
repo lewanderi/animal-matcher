@@ -1,4 +1,7 @@
-/* Reset some default styles */
+html {
+  font-size: clamp(16px, 1.2vw, 18px);
+}
+
 * {
   margin: 0;
   padding: 0;
@@ -7,4 +10,129 @@
 
 .hidden {
   display: none;
+}
+
+:root {
+    --primary: ;
+    --bg: #121212;
+    --text: #03DAC5;
+    --muted: rgba(3, 218, 197, 0.8);
+}
+
+body {
+  background: var(--bg);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: clamp(1.5rem, 4vw, 3rem);
+  padding: 1rem;
+}
+
+main {
+  width: min(600px, 100%);
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: clamp(1rem, 4vw, 2rem);
+}
+
+header {
+  width: 100%;
+  text-align: center;
+  padding-top: 1rem;
+}
+
+h1 {
+  font-size: clamp(2rem, 6vw, 3rem);
+  color: var(--text);
+}
+
+h2 {
+  font-size: clamp(1.5rem, 4.5vw, 2rem);
+  color: var(--text);
+}
+
+h3 {
+  font-size: clamp(1.2rem, 3.5vw, 1.5rem);
+  color: var(--text);
+}
+
+p {
+  font-size: clamp(1rem, 3vw, 1.25rem);
+  color: var(--text);
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.italic-word {
+  font-style: italic;
+}
+
+#input-section, #result-section {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(1rem, 4vw, 2rem);
+}
+
+#result-label {
+  margin-bottom: 0.5rem;
+}
+
+#adjective-form {
+  display: flex;
+  gap: 1rem;
+  flex-direction: column;
+  align-items: center;
+  }
+
+.button-group {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+input, button {
+  font-size: 1rem;
+  padding: 0.6rem 1rem;
+  border-radius: 0.5rem;
+  border: none;
+  outline: none;
+  font-family: inherit;
+}
+
+input {
+  width: min(300px, 90%);
+  background-color: #222;
+  color: var(--text);
+  transition: border 0.2s ease;
+}
+
+input:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px var(--muted);
+}
+
+button {
+  background-color: var(--text);
+  color: var(--bg);
+  cursor: pointer;
+}
+
+button:hover {
+  transform: scale(1.05) translateY(-1px);
+}
+
+button:active {
+  transform: translateY(0px);
+}
+
+#answer {
+  font-size: clamp(1.8rem, 9vw, 3rem);
+  word-break: break-word;
+  padding-bottom: 1rem;
 }
